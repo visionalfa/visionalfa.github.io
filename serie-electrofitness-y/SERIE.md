@@ -12,7 +12,7 @@ de la evaluación previa (y con apto médico cuando haga falta).
 | 1 | Running | Programas RESISTENCIA (resistencia a la fatiga, capacidad aeróbica), FUERZA/GLÚTEOS, recovery CAPILLARY y DRENAJE | hecho 15/11 |
 | 2 | Fútbol | Programa automático PREPARACIÓN FÚTBOL (resistencia y fuerza explosiva), recovery CONTRACTURAS | hecho 18/11 |
 | 3 | Menopausia | FUERZA (fuerza y resistencia muscular), SUELO PÉLVICO (estabilidad y control de la zona), sesiones cortas; siempre con consulta médica | pendiente |
-| 4 | En pareja / con amigas | Grupos de hasta 3, cada traje con su intensidad (cada persona tiene su propio panel y programa) | pendiente |
+| 4 | En pareja / con amigas | Grupos de hasta 3, cada traje con su intensidad (cada persona tiene su propio panel y programa) | hecho 25/11 |
 | 5 | Ciclismo / spinning | Programa automático BIKE (spinning, elíptica, remo), GLÚTEOS, RESISTENCIA | pendiente |
 | 6 | Boxeo | Programa automático COMBAT (bodycombat y boxeo) | pendiente |
 | 7 | Baile / zumba | Programa automático DANCE | pendiente |
@@ -21,3 +21,7 @@ de la evaluación previa (y con apto médico cuando haga falta).
 | 10 | Suelo pélvico | Programa SUELO PÉLVICO (estabilidad, control y salud de la zona) | pendiente |
 | 11 | Pádel | FUERZA, RESISTENCIA, ABDOMINAL (core), recovery | pendiente |
 | 12 | Glúteos | Programa automático GLÚTEOS | pendiente |
+
+Nota 22/11: para la semana 23-29/11 Flor programó por su cuenta reels de ciclismo (24/11), menopausia (26/11) y oficina/espalda (28/11).
+Por eso la entrega del 25/11 fue "amigas" (tema 4). Los temas 3, 5 y 9 siguen pendientes como carrusel, pero no conviene hacerlos
+antes del 10/12 para no repetir el tema de esos reels.

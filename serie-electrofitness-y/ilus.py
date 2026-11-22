@@ -78,4 +78,48 @@ def arco(c='#1565FF', f='#DCE7FF'):
   <path d="M118 128 L128 136 L124 148 L112 148 L108 136 Z" fill="{c}" stroke="none"/>
   <g transform="translate(176 20)" style="color:{c}">{RAYO}</g>''', vb='0 0 200 200', c=c, f=f)
 
-ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco}
+def duo(c='#1565FF', f='#DCE7FF'):
+    # dos personas chocando las manos arriba (entrenar de a dos) + rayo
+    return _svg(f'''
+  <ellipse cx="100" cy="184" rx="84" ry="9" fill="{f}" stroke="none"/>
+  <circle cx="100" cy="30" r="20" fill="{f}" stroke="none"/>
+  <circle cx="58" cy="62" r="13" fill="{c}" stroke="none"/>
+  <path d="M60 78 L64 124"/>
+  <path d="M62 88 L84 62 L96 38"/>
+  <path d="M62 90 L40 108"/>
+  <path d="M64 124 L50 152 L44 178"/>
+  <path d="M64 124 L76 154 L80 178"/>
+  <circle cx="142" cy="62" r="13" fill="{c}" stroke="none"/>
+  <path d="M140 78 L136 124"/>
+  <path d="M138 88 L116 62 L104 38"/>
+  <path d="M138 90 L160 108"/>
+  <path d="M136 124 L124 154 L120 178"/>
+  <path d="M136 124 L150 152 L156 178"/>
+  <g stroke-width="5" opacity=".6"><path d="M84 22l-8-8M116 22l8-8M100 12V2"/></g>
+  <g transform="translate(176 110)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+def perillas(c='#1565FF', f='#DCE7FF'):
+    # dos perillas de intensidad en posiciones distintas (cada traje con la suya)
+    return _svg(f'''
+  <rect x="14" y="40" width="172" height="120" rx="20" fill="{f}" stroke-width="7"/>
+  <circle cx="62" cy="96" r="30" fill="#fff"/>
+  <path d="M62 96 L44 78" stroke-width="9"/>
+  <circle cx="138" cy="96" r="30" fill="#fff"/>
+  <path d="M138 96 L162 88" stroke-width="9"/>
+  <g stroke-width="4" opacity=".6"><path d="M30 120l-6 6M62 58v-8M94 120l6 6M106 120l-6 6M138 58v-8M170 120l6 6"/></g>
+  <path d="M40 142h44M116 142h44" stroke-width="5" opacity=".5"/>
+  <g transform="translate(100 10)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+def calendario(c='#1565FF', f='#DCE7FF'):
+    # calendario con dos días marcados (se agendan juntas)
+    return _svg(f'''
+  <rect x="24" y="38" width="152" height="140" rx="16" fill="#fff"/>
+  <path d="M24 74h152" stroke-width="7"/>
+  <rect x="28" y="42" width="144" height="28" rx="10" fill="{f}" stroke="none"/>
+  <path d="M62 24v28M138 24v28" stroke-width="9"/>
+  <g stroke-width="4" opacity=".35"><path d="M50 100h16M92 100h16M134 100h16M50 128h16M134 128h16M50 156h16M92 156h16M134 156h16"/></g>
+  <circle cx="100" cy="128" r="17" fill="{f}" stroke-width="6"/>
+  <path d="M92 128l6 6 11-12" stroke-width="5"/>
+  <g transform="translate(100 18) scale(.9)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco, 'duo': duo, 'perillas': perillas, 'calendario': calendario}

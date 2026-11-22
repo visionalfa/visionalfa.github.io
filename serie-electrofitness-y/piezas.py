@@ -46,6 +46,13 @@ TEMAS = {
    placa(3, 'Y después<br>del partido:<br><em>aflojar</em>', 'Una sesión suave después de jugar puede ayudar a que el cuerpo se sienta más suelto.', 'Entre los programas recovery está <b>Contracturas</b>, con impulsos suaves para la tensión muscular. Si tenés una molestia o una lesión, primero consultá con tu médico.', 'bateria'),
    cierre('No reemplaza<br>la <em>cancha</em>', 'La complementa. 20 minutos, una o dos veces por semana, y la profe arma el plan después de la evaluación previa.'),
  ],
+ 'amigas': [
+   tapa('amigas', 'Con tu amiga, tu hermana o tu pareja: entrenar de a dos (o de a tres) tiene lo suyo.', 'duo'),
+   placa(1, 'Cada una<br>con su<br><em>intensidad</em>', 'Pueden entrenar juntas aunque una recién arranque y la otra venga entrenando hace rato. Cada traje se regula por separado.', 'En el equipo i-motion cada persona tiene <b>su propio programa y su intensidad</b>. La profe los va ajustando durante toda la clase.', 'perillas'),
+   placa(2, 'De a dos<br>cuesta menos<br><em>arrancar</em>', 'Cuando alguien te espera, es más difícil inventar excusas. Y la clase se pasa volando.', 'Las clases son en grupos de <b>hasta 3 personas</b>, de 20 minutos y con la profe siempre al lado.', 'calendario'),
+   placa(3, 'Aunque<br>busquen<br><em>otra cosa</em>', 'Una quiere más fuerza, la otra trabajar glúteos y la tercera recién empieza. Se puede, en la misma clase.', 'La profe elige el programa de cada una: por ejemplo <b>Fuerza</b>, <b>Glúteos</b> o <b>Basic</b>, pensado para quien recién empieza.', 'duo'),
+   cierre('Traé a<br>tu <em>amiga</em>', 'La clase de prueba es gratis para cada una. Completen el formulario del link de la bio y elijan su horario. Cada una hace su evaluación previa.'),
+ ],
 }
 
 if __name__ == '__main__':
