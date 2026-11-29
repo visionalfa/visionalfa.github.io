@@ -40,7 +40,7 @@ POSTS = {
    + H + PIEC.format('Probalo gratis'), None, None),
  '2026-12-06-post-cuantas-veces': ('oscuro',
    '<div class="eye" style="margin-top:250px">La duda del domingo</div><h1>¿Cuántas<br>veces por<br><em>semana?</em></h1>'
-   '<p class="sub">Una, dos o tres. Depende de lo que busques, de tu agenda y de cómo te vaya sintiendo. Lo charlamos con la profe después de la evaluación previa.</p>'
+   '<p class="sub">Una, dos o tres. Depende de lo que busques, de tu agenda y de cómo te vayas sintiendo. Lo charlamos con la profe después de la evaluación previa.</p>'
    + H + PIE.format('Clase gratis →'), None, None),
 }
 
