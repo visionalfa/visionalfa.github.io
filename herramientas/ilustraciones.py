@@ -93,14 +93,13 @@ def libros(w=300):
         x += 41
     return _svg(w, f'<circle cx="200" cy="210" r="170" fill="{VS}" opacity=".35"/>{lom}<rect x="44" y="340" width="312" height="12" rx="6" fill="{D}"/>{chispa(340, 80, .9)}{chispa(70, 84, .6, MO)}')
 
-def calendario(w=300, dias=(2, 3, 4), mes='NOVIEMBRE'):
+def calendario(w=300, dias=(2, 3, 4), mes='NOVIEMBRE', inicio=6, total=30):
     celdas = ''
     n = 1
-    # noviembre 2026 arranca domingo: columnas L M M J V S D
-    inicio = 6
+    # inicio: columna del día 1 (0 = lunes). Noviembre 2026 arranca domingo (6); diciembre 2026, martes (1)
     for k in range(35):
         r, c = divmod(k, 7)
-        if k < inicio or n > 30:
+        if k < inicio or n > total:
             continue
         cx, cy = 92 + c * 36, 172 + r * 36
         on = n in dias
