@@ -53,6 +53,13 @@ TEMAS = {
    placa(3, 'Aunque<br>busquen<br><em>otra cosa</em>', 'Una quiere más fuerza, la otra trabajar glúteos y la tercera recién empieza. Se puede, en la misma clase.', 'La profe elige el programa de cada una: por ejemplo <b>Fuerza</b>, <b>Glúteos</b> o <b>Basic</b>, pensado para quien recién empieza.', 'duo'),
    cierre('Traé a<br>tu <em>amiga</em>', 'La clase de prueba es gratis para cada una. Completen el formulario del link de la bio y elijan su horario. Cada una hace su evaluación previa.'),
  ],
+ 'boxeo': [
+   tapa('boxeo', 'Si entrenás boxeo, hacés bodycombat o te tienta empezar, esto te puede sumar.', 'guantes'),
+   placa(1, 'Golpes<br>con más<br><em>base</em>', 'Un buen golpe arranca en las piernas, pasa por la cadera y el abdomen y termina en el brazo. Fortalecer todo eso junto puede ayudarte a sentirte más firme.', 'El equipo i-motion tiene un programa automático <b>Combat</b>, pensado para bodycombat y boxeo.', 'bolsa'),
+   placa(2, 'Aguantar<br>el último<br><em>round</em>', 'Trabajar la resistencia muscular puede ayudar a que el cansancio en brazos y hombros llegue más tarde.', 'Con el programa <b>Resistencia</b>, pensado para la resistencia a la fatiga, la profe puede sumar ese trabajo a tu clase.', 'cronometro'),
+   placa(3, 'Hombros<br>y espalda,<br><em>más sueltos</em>', 'Después de una semana de guantes y bolsa, una sesión suave puede ayudar a que el cuerpo se sienta más liviano.', 'Entre los programas recovery están <b>Contracturas</b> y <b>Relax</b>, con impulsos suaves. Si tenés una molestia o una lesión, primero consultá con tu médico.', 'bateria'),
+   cierre('No reemplaza<br>tus <em>guantes</em>', 'Los complementa. 20 minutos, una o dos veces por semana, y la profe arma el plan después de la evaluación previa.'),
+ ],
 }
 
 if __name__ == '__main__':

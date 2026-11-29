@@ -14,7 +14,7 @@ de la evaluación previa (y con apto médico cuando haga falta).
 | 3 | Menopausia | FUERZA (fuerza y resistencia muscular), SUELO PÉLVICO (estabilidad y control de la zona), sesiones cortas; siempre con consulta médica | pendiente |
 | 4 | En pareja / con amigas | Grupos de hasta 3, cada traje con su intensidad (cada persona tiene su propio panel y programa) | hecho 25/11 |
 | 5 | Ciclismo / spinning | Programa automático BIKE (spinning, elíptica, remo), GLÚTEOS, RESISTENCIA | pendiente |
-| 6 | Boxeo | Programa automático COMBAT (bodycombat y boxeo) | pendiente |
+| 6 | Boxeo | Programa automático COMBAT (bodycombat y boxeo), RESISTENCIA, recovery CONTRACTURAS y RELAX | hecho 02/12 |
 | 7 | Baile / zumba | Programa automático DANCE | pendiente |
 | 8 | Empezar de cero | Programa BASIC (iniciación a la fuerza para quien recién empieza), CALIBRACIÓN en la primera sesión | pendiente |
 | 9 | Espalda y trabajo de oficina | Recovery CONTRACTURAS (tensión de la espalda), RELAX, DOLOR MECÁNICO (control postural) | pendiente |
@@ -25,3 +25,5 @@ de la evaluación previa (y con apto médico cuando haga falta).
 Nota 22/11: para la semana 23-29/11 Flor programó por su cuenta reels de ciclismo (24/11), menopausia (26/11) y oficina/espalda (28/11).
 Por eso la entrega del 25/11 fue "amigas" (tema 4). Los temas 3, 5 y 9 siguen pendientes como carrusel, pero no conviene hacerlos
 antes del 10/12 para no repetir el tema de esos reels.
+
+Nota 29/11: la entrega del 02/12 fue "boxeo" (tema 6), porque los temas 3, 5 y 9 siguen en espera hasta el 10/12.
