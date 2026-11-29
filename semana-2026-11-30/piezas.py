@@ -50,14 +50,17 @@ PORTADAS = {
 
 HIST = {
  '2026-11-30-a-historia': ('foto', H + '<div class="eye">Lunes</div><h1>Arrancamos<br>la <em>semana</em></h1><p class="sub">20 minutos con la profe al lado. ¿Te sumás?</p>', 'd28_0910_remo_kettle_ventanal', '45% 30%'),
- '2026-11-30-b-historia': ('claro', '<div class="eye" style="margin-top:120px">Encuesta</div><h1>¿Cuándo te<br>queda mejor<br><em>entrenar?</em></h1><p class="sub">Desde diciembre se suma el turno de las 8 de la mañana.</p>' + H + '<div class="linea"></div>', None, None),
+ # Desde el 29/11 todas las historias salen solas (Flor no pone más stickers): v2 sin espacio para sticker.
+ '2026-11-30-b-historia-v2': ('claro', '<div class="eye" style="margin-top:120px">Desde diciembre</div><h1>¿Mañana<br>o <em>tarde?</em></h1><p class="sub">Hay turnos para las dos.</p>'
+   '<div class="dato" style="font-size:34px"><b>Lunes a jueves:</b> de 8 a 11 y de 16 a 20:30<br><b>Viernes:</b> de 8 a 10 y de 16 a 19</div>'
+   '<p class="sub" style="margin-top:30px">Tu primera clase es gratis: la reservás desde el link de la bio.</p>' + H + '<div class="linea"></div>', None, None),
  '2026-12-01-a-historia': ('foto', H + '<div class="eye">Desde hoy</div><h1>También<br>a las <em>8</em></h1><p class="sub">Se suma el turno temprano. Los horarios completos están en el feed.</p>', 'd28_9f52_rodilla_arriba_espejo', '50% 28%'),
- '2026-12-01-b-historia': ('foto', VELO_ARRIBA + '<div class="eye" style="margin-top:20px">Deslizá</div><h1>¿Cuántas<br>ganas tenés<br>de <em>probar?</em></h1>' + H, 'd28_fd6c_traje_imotion_sentadilla', '50% 60%'),
+ '2026-12-01-b-historia-v2': ('foto', H + '<div class="eye">De cerca</div><h1>Esto es<br>el <em>traje</em></h1><p class="sub">Traje y pantalón con electrodos que activan los músculos mientras te movés. La profe ajusta la intensidad con vos.</p>', 'd28_fd6c_traje_imotion_sentadilla', '50% 40%'),
  '2026-12-02-a-historia': ('oscuro', '<div class="ilus-h">' + ILUS['guantes']('#2B7BFF', 'rgba(43,123,255,.18)') + '</div><div style="height:520px"></div><div class="eye">Serie · Nueva entrega</div><h1>Electro<br>fitness<br>y <em>boxeo</em></h1><p class="sub">Ya está en el feed. Pasá a verla y mandásela a quien vive con los guantes puestos.</p>' + H, None, None),
- '2026-12-02-b-historia': ('foto', VELO_ARRIBA + '<div class="eye" style="margin-top:20px">Encuesta</div><h1>¿Alguna vez<br>hiciste <em>boxeo?</em></h1>' + H, 'd28_b442_superman_mancuernas_profe', '55% 50%'),
+ '2026-12-02-b-historia-v2': ('foto', H + '<div class="eye">¿Hacés boxeo?</div><h1>Hay un<br>programa<br><em>para eso</em></h1><p class="sub">El equipo i-motion tiene uno pensado para boxeo y bodycombat: Combat. La profe lo suma si va con tu plan.</p>', 'd28_b442_superman_mancuernas_profe', '55% 30%'),
  '2026-12-03-a-historia': ('foto', H + '<div class="eye">Así se entrena</div><h1>Cada ejercicio,<br><em>a tu medida</em></h1><p class="sub">La profe mira, corrige y ajusta con vos.</p>', 'd28_d57f_bisagra_pierna_pared_cerca', '40% 30%'),
- '2026-12-03-b-historia': ('claro', '<div class="eye" style="margin-top:120px">Preguntanos</div><h1>¿Qué duda<br>tenés del<br><em>traje?</em></h1><p class="sub">Dejala acá abajo y la respondemos en historias.</p>' + H + '<div class="linea"></div>', None, None),
- '2026-12-04-a-historia': ('foto', H + '<div class="eye">Viernes</div><h1>Tu clase<br>de prueba es<br><em>gratis</em></h1><p class="sub">Tocá el link, completá el formulario y elegí tu horario.</p>' + STK, 'd28_8d5e_sentadilla_barra_ventanal', '50% 25%'),
+ '2026-12-03-b-historia-v2': ('claro', '<div class="eye" style="margin-top:120px">Lo que más nos preguntan</div><h1>¿Necesito<br><em>experiencia?</em></h1><p class="sub">No. La profe te guía desde el primer minuto, aunque nunca hayas entrenado. Vos venís con ropa cómoda; el traje te lo ponemos acá.</p>' + H + '<div class="linea"></div><div class="pie" style="margin-top:28px"><span>Córdoba 340 · Cipolletti</span><span class="boton">Clase gratis · link en la bio</span></div>', None, None),
+ '2026-12-04-a-historia-v2': ('foto', H + '<div class="eye">Viernes</div><h1>Tu clase<br>de prueba es<br><em>gratis</em></h1><p class="sub">Tocá el link de la bio, completá el formulario y elegí tu horario.</p>', 'd28_8d5e_sentadilla_barra_ventanal', '50% 25%'),
 }
 
 if __name__ == '__main__':
