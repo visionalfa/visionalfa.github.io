@@ -151,4 +151,36 @@ def bolsa(c='#1565FF', f='#DCE7FF'):
   <g transform="translate(104 98) scale(1.3)" style="color:{c}">{RAYO}</g>
   <ellipse cx="100" cy="194" rx="46" ry="5" fill="{f}" stroke="none"/>''', vb='0 0 200 204', c=c, f=f)
 
-ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco, 'duo': duo, 'perillas': perillas, 'calendario': calendario, 'guantes': guantes, 'bolsa': bolsa}
+def bailarina(c='#1565FF', f='#DCE7FF'):
+    # persona bailando: un brazo arriba, cadera de costado, pierna en paso + notas musicales
+    return _svg(f'''
+  <ellipse cx="96" cy="186" rx="70" ry="8" fill="{f}" stroke="none"/>
+  <circle cx="96" cy="100" r="58" fill="{f}" stroke="none"/>
+  <circle cx="90" cy="40" r="14" fill="{c}" stroke="none"/>
+  <path d="M92 56 Q100 80 94 104"/>
+  <path d="M94 64 L118 44 L128 14"/>
+  <path d="M92 66 L66 80 L50 70"/>
+  <path d="M94 104 L120 132 L118 176 L132 180"/>
+  <path d="M94 104 L74 140 L52 152"/>
+  <path d="M152 46 V18 L176 12 V40" stroke-width="5"/>
+  <ellipse cx="146" cy="47" rx="8" ry="6" fill="{c}" stroke="none"/>
+  <ellipse cx="170" cy="41" rx="8" ry="6" fill="{c}" stroke="none"/>
+  <path d="M30 32 V12 L40 16" stroke-width="5" opacity=".7"/>
+  <ellipse cx="25" cy="33" rx="6" ry="5" fill="{c}" stroke="none" opacity=".7"/>
+  <g transform="translate(170 110)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+def notas(c='#1565FF', f='#DCE7FF'):
+    # parlante con ondas y notas musicales
+    return _svg(f'''
+  <ellipse cx="100" cy="188" rx="70" ry="8" fill="{f}" stroke="none"/>
+  <rect x="34" y="60" width="80" height="120" rx="14" fill="#fff"/>
+  <circle cx="74" cy="138" r="26" fill="{f}" stroke-width="7"/>
+  <circle cx="74" cy="138" r="7" fill="{c}" stroke="none"/>
+  <circle cx="74" cy="86" r="10" fill="{f}" stroke-width="6"/>
+  <path d="M128 112c10 8 10 22 0 30M144 100c18 14 18 40 0 54" stroke-width="6" opacity=".7"/>
+  <path d="M140 60 V22 L176 14 V52" stroke-width="6"/>
+  <ellipse cx="132" cy="61" rx="10" ry="8" fill="{c}" stroke="none"/>
+  <ellipse cx="168" cy="53" rx="10" ry="8" fill="{c}" stroke="none"/>
+  <g transform="translate(80 22)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco, 'duo': duo, 'perillas': perillas, 'calendario': calendario, 'guantes': guantes, 'bolsa': bolsa, 'bailarina': bailarina, 'notas': notas}

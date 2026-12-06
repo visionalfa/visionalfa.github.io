@@ -60,6 +60,13 @@ TEMAS = {
    placa(3, 'Hombros<br>y espalda,<br><em>más sueltos</em>', 'Después de una semana de guantes y bolsa, una sesión suave puede ayudar a que el cuerpo se sienta más liviano.', 'Entre los programas recovery están <b>Contracturas</b> y <b>Relax</b>, con impulsos suaves. Si tenés una molestia o una lesión, primero consultá con tu médico.', 'bateria'),
    cierre('No reemplaza<br>tus <em>guantes</em>', 'Los complementa. 20 minutos, una o dos veces por semana, y la profe arma el plan después de la evaluación previa.'),
  ],
+ 'baile': [
+   tapa('baile', 'Si vas a zumba, a ritmos, a danza o simplemente no parás de bailar, esto te puede sumar.', 'bailarina'),
+   placa(1, 'Piernas<br>y core que<br><em>sostienen</em>', 'Pasos, saltos y giros salen de piernas, glúteos y abdomen fuertes. Trabajarlos puede ayudarte a sentirte más firme y con más control.', 'El equipo i-motion tiene un programa automático <b>Dance</b>, pensado para quienes bailan.', 'sentadilla'),
+   placa(2, 'Llegar con<br>ganas a la<br><em>última canción</em>', 'Trabajar la resistencia muscular puede ayudar a que el cansancio en las piernas llegue más tarde.', 'Con programas como <b>Resistencia</b> o <b>Cardio</b>, la profe puede sumar ese trabajo a tu clase según tu evaluación previa.', 'notas'),
+   placa(3, 'Y después:<br>piernas<br><em>más livianas</em>', 'Después de una semana de clases y ensayos, una sesión suave puede ayudar a que el cuerpo se sienta más suelto.', 'Entre los programas recovery están <b>Capillary</b> y <b>Relax</b>, con impulsos suaves. Si tenés una molestia o una lesión, primero consultá con tu médico.', 'bateria'),
+   cierre('No reemplaza<br>tu <em>clase de baile</em>', 'La complementa. 20 minutos, una o dos veces por semana, y la profe arma el plan después de la evaluación previa. Tu clase de prueba es gratis: la reservás desde el link de la bio.'),
+ ],
 }
 
 if __name__ == '__main__':
