@@ -18,16 +18,20 @@ P.CSS += '''
 .ilus{position:absolute;z-index:2}
 .claro .ilus{top:100px;right:70px;width:360px;height:360px}
 .oscuro .ilus{top:110px;right:40px;width:380px;height:380px;opacity:.95;filter:drop-shadow(0 0 30px rgba(43,123,255,.35))}
+/* placas claras (estética dic 2026): fondo blanco y rayo azul claro atrás, como en las oscuras */
+.claro{background:#FFFFFF}
+.claro .bg-rc{position:absolute;right:-220px;top:220px;width:900px;height:1125px;fill:rgba(43,123,255,.10);z-index:1}
 .nro{font-family:'Inter Display';font-style:italic;font-weight:900;font-size:120px;color:#1565FF;line-height:1;position:relative;z-index:3}
 '''
 H = '<div class="hueco"></div>'
+RAYO_CLARO = '<svg viewBox="0 0 40 50" class="bg-rc"><path d="M26 1 L5 29 L18 29 L13 49 L35 19 L22 19 Z"/></svg>'
 
 def tapa(tema, sub, ilus=None):
     il = f'<div class="ilus">{ILUS[ilus]("#2B7BFF","rgba(43,123,255,.18)")}</div>' if ilus else ''
     return ('oscuro', il + f'<div class="eye" style="margin-top:250px">Serie · Electrofitness y…</div><h1 style="font-size:170px">Electro<br>fitness<br>y <em>{tema}</em></h1><p class="sub">{sub}</p>' + H + '<div class="pie"><span>Deslizá</span><span class="boton">Ver más →</span></div>')
 def placa(n, titulo, texto, dato, ilus=None):
     il = f'<div class="ilus">{ILUS[ilus]()}</div>' if ilus else ''
-    return ('claro', il + f'<div class="serie" style="margin-top:150px">Electrofitness y…</div><div class="nro" style="margin-top:30px">{n:02d}</div><h1 style="font-size:124px">{titulo}</h1><p class="sub">{texto}</p><div class="dato">{dato}</div>' + H + '<div class="linea"></div>')
+    return ('claro', RAYO_CLARO + il + f'<div class="serie" style="margin-top:150px">Electrofitness y…</div><div class="nro" style="margin-top:30px">{n:02d}</div><h1 style="font-size:124px">{titulo}</h1><p class="sub">{texto}</p><div class="dato">{dato}</div>' + H + '<div class="linea"></div>')
 def cierre(titulo, texto):
     return ('oscuro', f'<div class="eye" style="margin-top:300px">PowerFit</div><h1>{titulo}</h1><p class="sub">{texto}</p>' + H + '<div class="pie"><span>Córdoba 340 · Cipolletti</span><span class="boton">Clase gratis →</span></div>')
 
