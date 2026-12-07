@@ -33,6 +33,10 @@ def tapa_clara(tema, sub, ilus=None):
     # tapa clara (dic 2026): para cuando el damero claro/oscuro del feed pide claro ese día
     il = f'<div class="ilus">{ILUS[ilus]()}</div>' if ilus else ''
     return ('claro', RAYO_CLARO + il + f'<div class="eye" style="margin-top:250px">Serie · Electrofitness y…</div><h1 style="font-size:170px">Electro<br>fitness<br>y <em>{tema}</em></h1><p class="sub">{sub}</p>' + H + '<div class="pie"><span>Deslizá</span><span class="boton">Ver más →</span></div>')
+def tapa_clara_foto(tema, sub):
+    # tapa clara para ilustración realista (dic 2026): deja libre el cuadrado de arriba a la derecha (640-1080 x 0-460),
+    # donde se pega la ilustración en Canva; el rayo baja para no cruzarse con ella.
+    return ('claro', RAYO_CLARO.replace('class="bg-rc"', 'class="bg-rc" style="top:480px"') + f'<div class="eye" style="margin-top:250px">Serie · Electrofitness y…</div><h1 style="font-size:170px">Electro<br>fitness<br>y <em>{tema}</em></h1><p class="sub">{sub}</p>' + H + '<div class="pie"><span>Deslizá</span><span class="boton">Ver más →</span></div>')
 def placa(n, titulo, texto, dato, ilus=None):
     il = f'<div class="ilus">{ILUS[ilus]()}</div>' if ilus else ''
     return ('claro', RAYO_CLARO + il + f'<div class="serie" style="margin-top:150px">Electrofitness y…</div><div class="nro" style="margin-top:30px">{n:02d}</div><h1 style="font-size:124px">{titulo}</h1><p class="sub">{texto}</p><div class="dato">{dato}</div>' + H + '<div class="linea"></div>')
@@ -77,6 +81,8 @@ TEMAS = {
  ],
 }
 
+TEMAS['baile-base'] = [tapa_clara_foto('baile', 'Si vas a zumba, a ritmos, a danza o simplemente no parás de bailar, esto te puede sumar.')]
+
 if __name__ == '__main__':
     tema, out = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
     with sync_playwright() as pw:
@@ -88,3 +94,4 @@ if __name__ == '__main__':
             if sz[0] > sz[1] + 2: print('DESBORDA', i, sz)
         b.close()
     print('ok')
+
