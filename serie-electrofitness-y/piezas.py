@@ -29,6 +29,10 @@ RAYO_CLARO = '<svg viewBox="0 0 40 50" class="bg-rc"><path d="M26 1 L5 29 L18 29
 def tapa(tema, sub, ilus=None):
     il = f'<div class="ilus">{ILUS[ilus]("#2B7BFF","rgba(43,123,255,.18)")}</div>' if ilus else ''
     return ('oscuro', il + f'<div class="eye" style="margin-top:250px">Serie · Electrofitness y…</div><h1 style="font-size:170px">Electro<br>fitness<br>y <em>{tema}</em></h1><p class="sub">{sub}</p>' + H + '<div class="pie"><span>Deslizá</span><span class="boton">Ver más →</span></div>')
+def tapa_clara(tema, sub, ilus=None):
+    # tapa clara (dic 2026): para cuando el damero claro/oscuro del feed pide claro ese día
+    il = f'<div class="ilus">{ILUS[ilus]()}</div>' if ilus else ''
+    return ('claro', RAYO_CLARO + il + f'<div class="eye" style="margin-top:250px">Serie · Electrofitness y…</div><h1 style="font-size:170px">Electro<br>fitness<br>y <em>{tema}</em></h1><p class="sub">{sub}</p>' + H + '<div class="pie"><span>Deslizá</span><span class="boton">Ver más →</span></div>')
 def placa(n, titulo, texto, dato, ilus=None):
     il = f'<div class="ilus">{ILUS[ilus]()}</div>' if ilus else ''
     return ('claro', RAYO_CLARO + il + f'<div class="serie" style="margin-top:150px">Electrofitness y…</div><div class="nro" style="margin-top:30px">{n:02d}</div><h1 style="font-size:124px">{titulo}</h1><p class="sub">{texto}</p><div class="dato">{dato}</div>' + H + '<div class="linea"></div>')
@@ -65,7 +69,7 @@ TEMAS = {
    cierre('No reemplaza<br>tus <em>guantes</em>', 'Los complementa. 20 minutos, una o dos veces por semana, y la profe arma el plan después de la evaluación previa.'),
  ],
  'baile': [
-   tapa('baile', 'Si vas a zumba, a ritmos, a danza o simplemente no parás de bailar, esto te puede sumar.', 'bailarina'),
+   tapa_clara('baile', 'Si vas a zumba, a ritmos, a danza o simplemente no parás de bailar, esto te puede sumar.', 'bailarina'),
    placa(1, 'Piernas<br>y core que<br><em>sostienen</em>', 'Pasos, saltos y giros salen de piernas, glúteos y abdomen fuertes. Trabajarlos puede ayudarte a sentirte más firme y con más control.', 'El equipo i-motion tiene un programa automático <b>Dance</b>, pensado para quienes bailan.', 'sentadilla'),
    placa(2, 'Llegar con<br>ganas a la<br><em>última canción</em>', 'Trabajar la resistencia muscular puede ayudar a que el cansancio en las piernas llegue más tarde.', 'Con programas como <b>Resistencia</b> o <b>Cardio</b>, la profe puede sumar ese trabajo a tu clase según tu evaluación previa.', 'notas'),
    placa(3, 'Y después:<br>piernas<br><em>más livianas</em>', 'Después de una semana de clases y ensayos, una sesión suave puede ayudar a que el cuerpo se sienta más suelto.', 'Entre los programas recovery están <b>Capillary</b> y <b>Relax</b>, con impulsos suaves. Si tenés una molestia o una lesión, primero consultá con tu médico.', 'bateria'),

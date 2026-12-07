@@ -32,3 +32,4 @@ Nota 06/12: para la semana 7-13/12 ya estaban programados (desde Metricool, el 5
 y todas las historias, incluido el miércoles 9/12 (no es de la serie) y un posteo propio "Electrofitness y ciclismo" el viernes 11/12.
 Para no duplicar, la entrega "baile" (tema 7) salió el domingo 13/12 a las 12:14, el único hueco libre. El tema 5 (ciclismo) sigue pendiente
 como carrusel, pero ya tuvo un posteo el 11/12: dejarlo para más adelante (enero).
+Nota 06/12 (b): la tapa de "baile" salió clara (electrofitness-y-baile-1-clara.png, función tapa_clara) para respetar el damero claro/oscuro del feed: el 6/12 fue oscuro y la semana 7-12 ya estaba cargada.
