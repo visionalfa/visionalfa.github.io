@@ -33,3 +33,11 @@ y todas las historias, incluido el miércoles 9/12 (no es de la serie) y un post
 Para no duplicar, la entrega "baile" (tema 7) salió el domingo 13/12 a las 12:14, el único hueco libre. El tema 5 (ciclismo) sigue pendiente
 como carrusel, pero ya tuvo un posteo el 11/12: dejarlo para más adelante (enero).
 Nota 06/12 (b): la tapa de "baile" salió clara (electrofitness-y-baile-1-clara.png, función tapa_clara) para respetar el damero claro/oscuro del feed: el 6/12 fue oscuro y la semana 7-12 ya estaba cargada.
+
+## Ilustraciones (desde 06/12/2026)
+Flor eligió ilustraciones realistas tipo pintura digital (no más dibujos de línea simples): personas con el traje i-motion negro con
+electrodos azules, fondo blanco con círculo celeste, notas/rayos azules. Se generan con IA en Canva (generate-image, con una imagen
+anterior como referencia para mantener el estilo) y se guardan en ilus-ia/. Para bajarlas: se ven en el thumbnail de una página de
+diseño de Canva (600x600). Se pegan sobre la placa con multiply (fondo blanco) arriba a la derecha (470 px), con el rayo de fondo más abajo.
+Mezclar mujeres y varones. Canva: MAHdANR6ZCQ (bailarina), MAHdAGDfio8 (boxeo mujer, sin traje), MAHdAOLYvxc (boxeo varón).
+Las placas interiores del 13/12 quedaron con los dibujos simples porque se acabaron los créditos de IA de Canva ese día.
