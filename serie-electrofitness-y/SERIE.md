@@ -41,3 +41,14 @@ anterior como referencia para mantener el estilo) y se guardan en ilus-ia/. Para
 diseño de Canva (600x600). Se pegan sobre la placa con multiply (fondo blanco) arriba a la derecha (470 px), con el rayo de fondo más abajo.
 Mezclar mujeres y varones. Canva: MAHdANR6ZCQ (bailarina), MAHdAGDfio8 (boxeo mujer, sin traje), MAHdAOLYvxc (boxeo varón).
 Las placas interiores del 13/12 quedaron con los dibujos simples porque se acabaron los créditos de IA de Canva ese día.
+
+### Desde el 06/12 las ilustraciones las genera Flor
+Las sube al Drive: carpeta "Powerfit" > "Ilustraciones", con nombre tema-N.png (1 = tapa, 2/3/4 = placas). Formato cuadrado.
+Estilo base (para pasarle a Flor al principio de cada indicación):
+"Ilustración digital semi-realista, tipo pintura digital con sombras suaves y proporciones reales (no caricatura, no foto). [ESCENA].
+La persona usa un traje de electrofitness negro y ajustado: chaleco sin mangas con bandas azul eléctrico y electrodos en el pecho y
+el abdomen, bandas azules en brazos y muslos, calzas negras y zapatillas. Cuerpo entero, centrada. Fondo blanco liso con un círculo
+celeste suave detrás y algunos detalles en azul eléctrico (rayitos, ondas o notas). Formato cuadrado. Sin texto ni logos."
+Conviene que adjunte ilus-ia/bailarina-traje.png como referencia de estilo.
+Pendientes: baile-2 (mujer, paso bajo y firme tipo zancada), baile-3 (varón bailando con energía, brazos arriba, notas),
+baile-4 (mujer relajada sentada en colchoneta estirando); menopausia-1..4 para la próxima entrega.
