@@ -183,4 +183,33 @@ def notas(c='#1565FF', f='#DCE7FF'):
   <ellipse cx="168" cy="53" rx="10" ry="8" fill="{c}" stroke="none"/>
   <g transform="translate(80 22)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
 
-ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco, 'duo': duo, 'perillas': perillas, 'calendario': calendario, 'guantes': guantes, 'bolsa': bolsa, 'bailarina': bailarina, 'notas': notas}
+def escritorio(c='#1565FF', f='#DCE7FF'):
+    # persona sentada en la compu (oficina): silla, escritorio y notebook
+    return _svg(f'''
+  <ellipse cx="100" cy="186" rx="76" ry="8" fill="{f}" stroke="none"/>
+  <circle cx="84" cy="96" r="60" fill="{f}" stroke="none"/>
+  <circle cx="66" cy="44" r="14" fill="{c}" stroke="none"/>
+  <path d="M68 62 Q62 90 66 116"/>
+  <path d="M68 72 L96 96 L124 92"/>
+  <path d="M66 116 L108 118 L108 166 L120 168"/>
+  <path d="M40 100 L44 140 M44 140 L32 180 M44 140 L60 180" stroke-width="6"/>
+  <path d="M30 98 Q38 120 66 120" stroke-width="6" opacity=".6"/>
+  <path d="M100 124 H184 M172 124 V182" stroke-width="7"/>
+  <path d="M138 122 L150 82 L182 82 L172 122" fill="#fff" stroke-width="6"/>
+  <g transform="translate(36 22)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+def estirar(c='#1565FF', f='#DCE7FF'):
+    # persona parada estirando los brazos arriba, espalda larga
+    return _svg(f'''
+  <ellipse cx="100" cy="186" rx="64" ry="8" fill="{f}" stroke="none"/>
+  <circle cx="100" cy="104" r="62" fill="{f}" stroke="none"/>
+  <circle cx="100" cy="58" r="14" fill="{c}" stroke="none"/>
+  <path d="M100 76 L100 124"/>
+  <path d="M100 82 L84 50 L90 14"/>
+  <path d="M100 82 L116 50 L110 14"/>
+  <path d="M100 124 L86 176 L74 180"/>
+  <path d="M100 124 L114 176 L126 180"/>
+  <path d="M60 80 Q52 100 60 120 M140 80 Q148 100 140 120" stroke-width="5" opacity=".6"/>
+  <g transform="translate(162 40)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco, 'duo': duo, 'perillas': perillas, 'calendario': calendario, 'guantes': guantes, 'bolsa': bolsa, 'bailarina': bailarina, 'notas': notas, 'escritorio': escritorio, 'estirar': estirar}

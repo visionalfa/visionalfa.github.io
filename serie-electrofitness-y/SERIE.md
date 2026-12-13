@@ -17,7 +17,7 @@ de la evaluación previa (y con apto médico cuando haga falta).
 | 6 | Boxeo | Programa automático COMBAT (bodycombat y boxeo), RESISTENCIA, recovery CONTRACTURAS y RELAX | hecho 02/12 |
 | 7 | Baile / zumba | Programa automático DANCE | hecho 13/12 |
 | 8 | Empezar de cero | Programa BASIC (iniciación a la fuerza para quien recién empieza), CALIBRACIÓN en la primera sesión | pendiente |
-| 9 | Espalda y trabajo de oficina | Recovery CONTRACTURAS (tensión de la espalda), RELAX, DOLOR MECÁNICO (control postural) | pendiente |
+| 9 | Espalda y trabajo de oficina | Recovery CONTRACTURAS (tensión de la espalda), RELAX, DOLOR MECÁNICO (control postural) | hecho 20/12 |
 | 10 | Suelo pélvico | Programa SUELO PÉLVICO (estabilidad, control y salud de la zona) | pendiente |
 | 11 | Pádel | FUERZA, RESISTENCIA, ABDOMINAL (core), recovery | pendiente |
 | 12 | Glúteos | Programa automático GLÚTEOS | pendiente |
@@ -33,6 +33,14 @@ y todas las historias, incluido el miércoles 9/12 (no es de la serie) y un post
 Para no duplicar, la entrega "baile" (tema 7) salió el domingo 13/12 a las 12:14, el único hueco libre. El tema 5 (ciclismo) sigue pendiente
 como carrusel, pero ya tuvo un posteo el 11/12: dejarlo para más adelante (enero).
 Nota 06/12 (b): la tapa de "baile" salió clara (electrofitness-y-baile-1-clara.png, función tapa_clara) para respetar el damero claro/oscuro del feed: el 6/12 fue oscuro y la semana 7-12 ya estaba cargada.
+
+Nota 13/12: para la semana 14-20/12 Flor y su equipo ya habían programado (el 5/12) los posteos de lunes a sábado a las 12:14
+(el lunes 14/12 es un posteo de MENOPAUSIA y el martes 15/12 uno de "no importa la edad ni cuánto hace que no entrenás") y las 10 historias.
+El único hueco fue el domingo 20/12: salió "Electrofitness y oficina" (tema 9; el reel de oficina fue el 28/11, más de 2 semanas antes).
+Se salteó menopausia (3) para no repetir el tema del 14/12 en la misma semana, y empezar de cero (8) por el posteo del 15/12.
+Tema 3 (menopausia) queda como próximo, desde la semana del 21/12. Tapa oscura (damero: 13/12 claro, Flor 14-19 deducido oscuro/claro alternado,
+19/12 claro → 20/12 oscuro); hay versión clara de repuesto: 2026-12-20/electrofitness-y-oficina-1-clara.png.
+No había carpeta "Ilustraciones" en el Drive ni ilustraciones de oficina: el carrusel salió con dibujos de ilus.py (nuevos: escritorio y estirar).
 
 ## Ilustraciones (desde 06/12/2026)
 Flor eligió ilustraciones realistas tipo pintura digital (no más dibujos de línea simples): personas con el traje i-motion negro con
@@ -51,4 +59,4 @@ el abdomen, bandas azules en brazos y muslos, calzas negras y zapatillas. Cuerpo
 celeste suave detrás y algunos detalles en azul eléctrico (rayitos, ondas o notas). Formato cuadrado. Sin texto ni logos."
 Conviene que adjunte ilus-ia/bailarina-traje.png como referencia de estilo.
 Pendientes: baile-2 (mujer, paso bajo y firme tipo zancada), baile-3 (varón bailando con energía, brazos arriba, notas),
-baile-4 (mujer relajada sentada en colchoneta estirando); menopausia-1..4 para la próxima entrega.
+baile-4 (mujer relajada sentada en colchoneta estirando); menopausia-1..4 para la próxima entrega (21-27/12); oficina-1..4 si Flor quiere cambiar los dibujos del 20/12.

@@ -83,6 +83,16 @@ TEMAS = {
 
 TEMAS['baile-base'] = [tapa_clara_foto('baile', 'Si vas a zumba, a ritmos, a danza o simplemente no parás de bailar, esto te puede sumar.')]
 
+TEMAS['oficina'] = [
+   tapa('oficina', 'Si pasás muchas horas sentada frente a la compu y terminás el día con la espalda cargada, esto te puede sumar.', 'escritorio'),
+   placa(1, 'Core y<br>espalda que<br><em>sostienen</em>', 'Pasar muchas horas sentada pide un abdomen y una espalda fuertes. Trabajarlos puede ayudarte a sentirte más firme en la silla y al moverte.', 'El equipo i-motion tiene programas de <b>Abdominal</b> y <b>Fuerza</b>, y uno llamado <b>Dolor mecánico</b>, pensado para trabajar el control postural.', 'sentadilla'),
+   placa(2, 'Aflojar<br>la <em>tensión</em>', 'Después de una semana de compu, reuniones y apuro, una sesión suave puede ayudar a que la espalda se sienta más suelta.', 'Entre los programas recovery está <b>Contracturas</b>, con impulsos suaves para la tensión de la espalda. Si tenés dolor o una lesión, primero consultá con tu médico.', 'estirar'),
+   placa(3, 'Entra en<br>tu <em>día</em>', 'La clase dura 20 minutos: antes del trabajo, al mediodía o a la salida. Y podés cerrar la sesión más tranquila.', 'El programa <b>Relax</b> trabaja con impulsos suaves. La profe arma tu plan después de la evaluación previa.', 'cronometro'),
+   cierre('No reemplaza<br>tus <em>pausas</em>', 'Las complementa: levantate, estirá, caminá un rato. Y para sumar fuerza, 20 minutos con la profe al lado. Tu clase de prueba es gratis: la reservás desde el link de la bio.'),
+]
+
+TEMAS['oficina-clara'] = [tapa_clara('oficina', 'Si pasás muchas horas sentada frente a la compu y terminás el día con la espalda cargada, esto te puede sumar.', 'escritorio')]
+
 if __name__ == '__main__':
     tema, out = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
     with sync_playwright() as pw:
