@@ -213,3 +213,28 @@ def estirar(c='#1565FF', f='#DCE7FF'):
   <g transform="translate(162 40)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
 
 ILUS = {'pesa': pesa, 'corredor': corredor, 'sentadilla': sentadilla, 'cronometro': cronometro, 'bateria': bateria, 'pelota': pelota, 'arco': arco, 'duo': duo, 'perillas': perillas, 'calendario': calendario, 'guantes': guantes, 'bolsa': bolsa, 'bailarina': bailarina, 'notas': notas, 'escritorio': escritorio, 'estirar': estirar}
+
+def puente(c='#1565FF', f='#DCE7FF'):
+    # persona acostada boca arriba haciendo puente de glúteos (suelo pélvico / core)
+    return _svg(f'''
+  <ellipse cx="100" cy="170" rx="84" ry="9" fill="{f}" stroke="none"/>
+  <circle cx="104" cy="112" r="58" fill="{f}" stroke="none"/>
+  <circle cx="34" cy="150" r="13" fill="{c}" stroke="none"/>
+  <path d="M50 150 L104 112"/>
+  <path d="M104 112 L138 104 L150 160 L166 162"/>
+  <path d="M60 160 L94 162" stroke-width="7"/>
+  <path d="M88 84 Q104 70 120 84" stroke-width="5" opacity=".6"/>
+  <g transform="translate(150 40)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+def planilla(c='#1565FF', f='#DCE7FF'):
+    # planilla con tildes: evaluación previa
+    return _svg(f'''
+  <circle cx="104" cy="104" r="64" fill="{f}" stroke="none"/>
+  <rect x="58" y="34" width="88" height="128" rx="10" fill="#fff"/>
+  <path d="M84 30 h36 v14 h-36 z" fill="{c}" stroke="none"/>
+  <path d="M74 72 l8 8 l14 -16 M74 104 l8 8 l14 -16 M74 136 l8 8 l14 -16" stroke-width="6"/>
+  <path d="M108 76 h26 M108 108 h26 M108 140 h18" stroke-width="5" opacity=".6"/>
+  <g transform="translate(166 30)" style="color:{c}">{RAYO}</g>''', c=c, f=f)
+
+ILUS['puente'] = puente
+ILUS['planilla'] = planilla

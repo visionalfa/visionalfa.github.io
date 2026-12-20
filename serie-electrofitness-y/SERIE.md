@@ -18,7 +18,7 @@ de la evaluación previa (y con apto médico cuando haga falta).
 | 7 | Baile / zumba | Programa automático DANCE | hecho 13/12 |
 | 8 | Empezar de cero | Programa BASIC (iniciación a la fuerza para quien recién empieza), CALIBRACIÓN en la primera sesión | pendiente |
 | 9 | Espalda y trabajo de oficina | Recovery CONTRACTURAS (tensión de la espalda), RELAX, DOLOR MECÁNICO (control postural) | hecho 20/12 |
-| 10 | Suelo pélvico | Programa SUELO PÉLVICO (estabilidad, control y salud de la zona) | pendiente |
+| 10 | Suelo pélvico | Programa SUELO PÉLVICO (estabilidad, control y salud de la zona) | hecho 23/12 |
 | 11 | Pádel | FUERZA, RESISTENCIA, ABDOMINAL (core), recovery | pendiente |
 | 12 | Glúteos | Programa automático GLÚTEOS | pendiente |
 
@@ -42,6 +42,14 @@ Tema 3 (menopausia) queda como próximo, desde la semana del 21/12. Tapa oscura 
 19/12 claro → 20/12 oscuro); hay versión clara de repuesto: 2026-12-20/electrofitness-y-oficina-1-clara.png.
 No había carpeta "Ilustraciones" en el Drive ni ilustraciones de oficina: el carrusel salió con dibujos de ilus.py (nuevos: escritorio y estirar).
 
+Nota 20/12: para la semana 21-27/12 ya estaban cargados (5/12 y 4/12) los posteos lun 21, mar 22 y jue 24 (Navidad), y la entrega "baile"
+aparece reprogramada para el dom 27/12 (no salió el 13/12). Miércoles 23 libre: salió "Electrofitness y suelo pélvico" (tema 10).
+Se salteó menopausia (3) porque el 14/12 salió un posteo de menopausia (regla de no repetir el tema de las 2 semanas anteriores), y
+empezar de cero (8) por el posteo del 15/12 ("no importa la edad ni cuánto hace que no entrenás"). Ciclismo (5) sigue para enero.
+PRÓXIMA ENTREGA: menopausia (3), semana del 28/12 (ya pasan más de 2 semanas del 14/12).
+Tapa clara (damero: 20/12 oscuro → 21 claro, 22 oscuro, 23 claro, 24 oscuro, 25 claro, 26 oscuro, 27 baile claro).
+No había ilustraciones de suelo pélvico en el Drive: salió con dibujos de ilus.py (nuevos: puente y planilla).
+
 ## Ilustraciones (desde 06/12/2026)
 Flor eligió ilustraciones realistas tipo pintura digital (no más dibujos de línea simples): personas con el traje i-motion negro con
 electrodos azules, fondo blanco con círculo celeste, notas/rayos azules. Se generan con IA en Canva (generate-image, con una imagen
@@ -58,5 +66,5 @@ La persona usa un traje de electrofitness negro y ajustado: chaleco sin mangas c
 el abdomen, bandas azules en brazos y muslos, calzas negras y zapatillas. Cuerpo entero, centrada. Fondo blanco liso con un círculo
 celeste suave detrás y algunos detalles en azul eléctrico (rayitos, ondas o notas). Formato cuadrado. Sin texto ni logos."
 Conviene que adjunte ilus-ia/bailarina-traje.png como referencia de estilo.
-Pendientes: baile-2 (mujer, paso bajo y firme tipo zancada), baile-3 (varón bailando con energía, brazos arriba, notas),
+Pendientes: suelo-pelvico-1..4 (si Flor quiere cambiar los dibujos del 23/12), menopausia-1..4 (entrega del 28/12-3/1), baile-2 (mujer, paso bajo y firme tipo zancada), baile-3 (varón bailando con energía, brazos arriba, notas),
 baile-4 (mujer relajada sentada en colchoneta estirando); menopausia-1..4 para la próxima entrega (21-27/12); oficina-1..4 si Flor quiere cambiar los dibujos del 20/12.

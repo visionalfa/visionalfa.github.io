@@ -93,6 +93,15 @@ TEMAS['oficina'] = [
 
 TEMAS['oficina-clara'] = [tapa_clara('oficina', 'Si pasás muchas horas sentada frente a la compu y terminás el día con la espalda cargada, esto te puede sumar.', 'escritorio')]
 
+TEMAS['suelo-pelvico'] = [
+   (lambda t: (t[0], t[1].replace('margin-top:250px', 'margin-top:170px').replace('font-size:170px', 'font-size:146px;line-height:1.08').replace('y <em>suelo pélvico</em>', 'y <em>suelo<br>pélvico</em>')))(
+     tapa_clara('suelo pélvico', 'Una zona de la que se habla poco y que trabaja todo el día: cuando te reís, saltás, levantás algo o entrenás.', 'puente')),
+   placa(1, 'Una zona<br>que <em>sostiene</em>', 'El suelo pélvico trabaja junto con el abdomen y la espalda baja para darte estabilidad en el día a día.', 'El equipo i-motion tiene un programa de <b>Suelo pélvico</b>, pensado para trabajar la estabilidad y el control de la zona.', 'estirar'),
+   placa(2, 'Junto con<br>tu <em>core</em>', 'En la clase se puede combinar con ejercicios simples de abdomen y glúteos, a tu ritmo y sin cargar peso.', 'La profe puede sumar programas como <b>Abdominal</b> o <b>Glúteos</b> y va ajustando la intensidad con vos durante toda la clase.', 'perillas'),
+   placa(3, 'Primero,<br><em>tu médico</em>', 'Si tenés alguna molestia, estás en tratamiento o querés volver a entrenar después de un embarazo, consultalo antes con tu médico.', 'Antes de empezar hay una <b>evaluación previa</b> y se pide apto médico según cada caso. El embarazo y el posparto reciente están entre las contraindicaciones del equipo.', 'planilla'),
+   cierre('No reemplaza<br>a tu <em>especialista</em>', 'Lo complementa. 20 minutos con la profe al lado, después de la evaluación previa. Tu clase de prueba es gratis: la reservás desde el link de la bio.'),
+]
+
 if __name__ == '__main__':
     tema, out = sys.argv[1], sys.argv[2]; os.makedirs(out, exist_ok=True)
     with sync_playwright() as pw:
