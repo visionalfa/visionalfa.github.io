@@ -96,8 +96,115 @@ section{padding:72px 0}
 .contact .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .contact .mail{margin-top:18px;font-size:15px;color:#b8c7bc}
 footer{background:var(--deep);color:#8fa096;font-size:14px;padding:22px 0 30px;border-top:1px solid #2c3d32}
-footer .legal{margin-top:12px;font-size:13px;justify-content:flex-start;gap:8px 18px}
 footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+footer .legal{margin-top:12px;font-size:13px;justify-content:flex-start;gap:8px 18px}
+
+
+/* intro con scroll */
+.scrolly{height:230svh;background:var(--deep);color:#F4F3EE;position:relative}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center;contain:layout paint}
+.stage .glow{position:absolute;width:min(90vw,720px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#2c5a3f 0%,#16231B00 65%);opacity:0;will-change:opacity}
+.logo-stack{position:relative;width:clamp(220px,46vw,380px);aspect-ratio:1;margin-top:-6svh}
+.tile{position:absolute;inset:0;border-radius:24%;background:#E3A82B;opacity:0;transform:scale(.6);will-change:transform,opacity}
+.piece{position:absolute;inset:0;will-change:transform}
+.piece svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.piece path{fill:none;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}
+.piece.v .lt path{stroke:#E3A82B}.piece.a .lt path{stroke:#F4F3EE}.piece .dk path{stroke:#16231B}
+.piece .dk{opacity:0;will-change:opacity}
+.shadow{position:absolute;left:10%;right:10%;bottom:-10%;height:10%;border-radius:50%;background:radial-gradient(closest-side,#000a,#0000);opacity:0;will-change:opacity}
+.capts{position:absolute;left:0;right:0;bottom:14svh;text-align:center;height:4.5em;padding:0 20px}
+.capt{position:absolute;left:0;right:0;opacity:0;transform:translateY(14px);transition:opacity .4s ease,transform .4s ease}
+.capt.on{opacity:1;transform:none}
+.capt small{display:block;color:#E3A82B;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.capt span{display:block;font-size:clamp(20px,3vw,28px);font-weight:700;margin-top:6px}
+.brand{position:absolute;left:0;right:0;bottom:12svh;text-align:center;padding:0 20px;opacity:0;will-change:transform,opacity}
+.brand .name{font-size:clamp(40px,7vw,76px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.brand .tagline{color:#d6dbd3;font-size:clamp(17px,2.2vw,21px);margin:12px auto 0;max-width:34ch}
+.hint{position:absolute;left:0;right:0;width:max-content;margin:0 auto;bottom:24px;color:#b8c7bc;font-size:14px;text-align:center;will-change:opacity}
+.hint span{display:block;font-size:22px;animation:nudge 1.6s ease-in-out infinite}
+.skip{position:absolute;top:18px;right:20px;color:#b8c7bc;font-size:14px;text-decoration:none;padding:8px 4px;z-index:2}
+.bar{position:absolute;left:0;top:0;height:3px;width:100%;background:#E3A82B;transform-origin:0 50%;transform:scaleX(0);will-change:transform}
+@keyframes nudge{50%{transform:translateY(6px)}}
+@media(prefers-reduced-motion:reduce){.scrolly{height:100svh}.hint span{animation:none}}
+
+
+/* franjas a todo el ancho (estilo plantilla) */
+main>section{padding:clamp(72px,10vw,120px) 0}
+.eyebrow{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+.strip-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.strip-head h2{font-size:clamp(34px,4.6vw,56px)}
+.strip-head p{font-size:18px}
+/* hero en papel */
+.hero{background:#F4F3EE;color:#16231B;color-scheme:light;padding:56px 0 96px}
+.hero h1{font-size:clamp(38px,5.8vw,64px)}
+.hero h1 b{color:#1F3D2B;background:linear-gradient(transparent 62%,#E3A82B88 0)}
+.hero p.lead{color:#4a5a4f}
+.hero .eyebrow{color:#1F3D2B}
+.hero .ghost{color:#16231B;border-color:#16231B44}
+/* casos en verde */
+#casos{background:#1F3D2B;color:#F4F3EE}
+#casos .eyebrow{color:#E3A82B}
+#casos .intro{color:#c9d3cc;margin:0}
+#casos .case{background:#F4F3EE;color:#16231B;border:0;color-scheme:light}
+#casos .case .ba b{color:#4a5a4f}
+#casos .case .ba div{border-left-color:#d6d2c4}
+#casos .case.feature{background:#16231B;color:#F4F3EE}
+#casos .case.feature .ba b{color:#b8c7bc}
+#casos .case.feature .ba div{border-left-color:#ffffff33}
+#casos .case .ba div.now{border-left-color:#E3A82B}
+/* cómo en mostaza */
+.how .eyebrow{color:#5a4a1c}
+.how .steps{gap:0;background:#F4F3EE;border-radius:4px;overflow:hidden}
+.how .step{border-radius:0;padding:36px 30px;border-right:1px solid #e3dfd0}
+.how .step:last-child{border-right:0}
+/* quién soy en papel */
+.me{background:#F4F3EE;color:#16231B;color-scheme:light}
+.me .eyebrow{color:#1F3D2B}
+.me .face{border-radius:4px;background:#1F3D2B;max-width:460px;width:100%}
+.me .intro{color:#4a5a4f;font-size:18px}
+/* contacto en verde oscuro, dividido */
+.contact{text-align:left}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center}
+.contact h2{font-size:clamp(34px,4.6vw,56px)}
+.contact p{margin:16px 0 28px}
+.contact .ctas{justify-content:flex-start}
+.contact .eyebrow{color:#E3A82B}
+.chat{background:#0c120e;border-radius:28px;padding:22px;display:grid;gap:10px;box-shadow:0 0 0 2px #2e4436;max-width:380px;justify-self:center;width:100%}
+.chat .who{display:flex;align-items:center;gap:10px;color:#d6dbd3;font-size:14px;padding-bottom:10px;border-bottom:1px solid #2c3d32}
+.chat .who i{width:34px;height:34px;border-radius:50%;background:#E3A82B;display:grid;place-items:center;font-style:normal;font-weight:800;color:#16231B;font-size:13px}
+.bub{max-width:85%;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.4}
+.bub.in{background:#1F3D2B;color:#F4F3EE;border-bottom-left-radius:4px}
+.bub.out{background:#E3A82B;color:#16231B;justify-self:end;border-bottom-right-radius:4px}
+
+/* franjas que se apilan al deslizar */
+.stack{position:sticky;top:var(--st,0px)}
+.stack:not(.hero){border-radius:28px 28px 0 0;box-shadow:0 -18px 40px #0000002e;margin-top:-28px}
+.stack>.wrap{transform-origin:50% 0;will-change:transform}
+.stack .dim{position:absolute;inset:0;background:#0b130e;opacity:0;pointer-events:none;border-radius:inherit;will-change:opacity}
+footer{position:relative;z-index:9}
+@media(prefers-reduced-motion:reduce){.stack{position:relative;top:auto}}
+
+
+/* fotos */
+.ph{position:relative;margin:0;border-radius:6px;overflow:hidden;background:#2a4a36;aspect-ratio:var(--ar,4/3)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.ph figcaption{position:absolute;left:12px;bottom:12px;background:#16231Bcc;color:#F4F3EE;font-size:13px;padding:5px 10px;border-radius:999px}
+.ph.off img{display:none}
+.ph.off::before{content:attr(data-alt);position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:#d6dbd3;font-size:15px;background:repeating-linear-gradient(135deg,#1F3D2B 0 18px,#24452f 18px 36px)}
+.gallery{background:#E9E5D6;color:#16231B;color-scheme:light}
+.gallery .eyebrow{color:#1F3D2B}
+.gallery .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.gallery .row .ph{--ar:4/5}
+.gallery .row .ph:nth-child(2){transform:translateY(28px)}
+.credit{font-size:13px;color:#5c675f;margin-top:48px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 56px;align-items:center}
+#casos .split{margin-bottom:8px}
+#casos .ph{--ar:1/1;max-width:520px;justify-self:end;width:100%}
+.how .split{margin-bottom:40px}
+.how .ph{--ar:4/3}
+@media(max-width:820px){.split{grid-template-columns:minmax(0,1fr)}#casos .ph{justify-self:stretch;max-width:none;--ar:4/3}.gallery .row{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery .row .ph:nth-child(2){transform:none}.gallery .row .ph:nth-child(3){grid-column:1/-1;--ar:16/9}}
+
+@media(max-width:820px){.strip-head,.contact .wrap{grid-template-columns:minmax(0,1fr)}.how .step{border-right:0;border-bottom:1px solid #e3dfd0}.how .step:last-child{border-bottom:0}.chat{justify-self:stretch}}
 
 @media(max-width:820px){
  .hero .wrap,.me .wrap{grid-template-columns:minmax(0,1fr)}
@@ -109,6 +216,30 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </style>
 </head>
 <body>
+
+<section class="scrolly" id="bienvenida" aria-label="Bienvenida a Visión Alfa">
+ <div class="stage" id="stage">
+  <div class="bar" aria-hidden="true"></div>
+  <a class="skip" href="#inicio">Saltar</a>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="logo-stack" aria-hidden="true">
+   <div class="shadow"></div>
+   <div class="tile"></div>
+   <div class="piece v" id="pv"><svg class="lt" viewBox="0 0 100 100"><path d="M18 27 L32 73 L46 27"/></svg><svg class="dk" viewBox="0 0 100 100"><path d="M18 27 L32 73 L46 27"/></svg></div>
+   <div class="piece a" id="pa"><svg class="lt" viewBox="0 0 100 100"><path d="M54 73 L68 27 L82 73"/></svg><svg class="dk" viewBox="0 0 100 100"><path d="M54 73 L68 27 L82 73"/></svg></div>
+  </div>
+  <div class="capts" aria-hidden="true">
+   <p class="capt" data-from=".05" data-to=".3"><small>Paso 1</small><span>Me contás qué te lleva tiempo</span></p>
+   <p class="capt" data-from=".3" data-to=".52"><small>Paso 2</small><span>Lo armo con IA, a tu medida</span></p>
+   <p class="capt" data-from=".52" data-to=".72"><small>Paso 3</small><span>Lo usás en tu negocio desde el primer día</span></p>
+  </div>
+  <div class="brand">
+   <p class="name">Visión Alfa</p>
+   <p class="tagline">Herramientas con IA para negocios chicos, armadas a medida.</p>
+  </div>
+  <p class="hint">Deslizá para ver<span aria-hidden="true">↓</span></p>
+ </div>
+</section>
 
 <header class="top">
  <div class="wrap">
@@ -123,9 +254,10 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </header>
 
 <main id="inicio">
-<section class="hero">
+<section class="hero stack" style="z-index:1">
  <div class="wrap">
   <div>
+   <span class="eyebrow">IA para negocios chicos</span>
    <h1>Herramientas con IA que <b>resuelven problemas reales</b> de negocios chicos.</h1>
    <p class="lead">Soy Flor. Con IA armé la app de turnos de un gimnasio, la agenda de un veterinario, tableros y páginas para clientes, sorteos sin papel y mi propia agenda. Todo está funcionando hoy. Contame qué te lleva más tiempo en tu negocio y te lo armo.</p>
    <div class="ctas">
@@ -152,17 +284,35 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
  </div>
 </section>
 
-<section id="casos">
+<section class="gallery stack" id="negocios" style="z-index:2">
  <div class="wrap">
-  <h2>Seis casos que ya funcionan</h2>
-  <p class="intro">Cada uno empezó con un problema concreto de todos los días. Los del trabajo comercial se cuentan sin nombres de empresas ni de clientes.</p>
+  <div class="split">
+   <div><span class="eyebrow">Para quién es</span><h2>Para negocios chicos que se manejan con el celular y una libreta</h2></div>
+   <p class="intro" style="color:#4a5a4f;font-size:18px;margin:0">Peluquerías, locales de ropa, talleres, gimnasios, veterinarias. Si hoy anotás turnos, precios o pedidos a mano o en WhatsApp, hay algo para ordenar.</p>
+  </div>
+  <div class="row">
+   <figure class="ph" data-alt="Mujer revisando una tablet en su peluquería"><img src="https://images.unsplash.com/photo-1582582450303-48cc2cfa2c43?ixlib=rb-4.1.0&w=900&h=1100&fit=crop&crop=faces&q=70&fm=jpg" alt="Mujer revisando una tablet en su peluquería" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('off')"><figcaption>Peluquería</figcaption></figure>
+   <figure class="ph" data-alt="Dueña de un local de ropa con una tablet"><img src="https://images.unsplash.com/photo-1753161618091-b4cf35b9aa99?ixlib=rb-4.1.0&w=900&h=1100&fit=crop&crop=faces&q=70&fm=jpg" alt="Dueña de un local de ropa con una tablet" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('off')"><figcaption>Local de ropa</figcaption></figure>
+   <figure class="ph" data-alt="Mujer usando una tablet en su taller de cerámica"><img src="https://images.unsplash.com/photo-1794208935816-ec51370bb5cc?ixlib=rb-4.1.0&w=900&h=1100&fit=crop&crop=faces&q=70&fm=jpg" alt="Mujer usando una tablet en su taller de cerámica" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('off')"><figcaption>Taller</figcaption></figure>
+  </div>
+  <p class="credit">Fotos ilustrativas de Unsplash, no son clientes.</p>
+ </div>
+</section>
+
+<section id="casos" class="stack" style="z-index:3">
+ <div class="wrap">
+  <div class="split">
+   <div><span class="eyebrow">Casos reales</span><h2 style="font-size:clamp(34px,4.6vw,56px)">Siete casos que ya funcionan</h2>
+   <p class="intro" style="margin-top:18px;font-size:18px">Cada uno empezó con un problema concreto de todos los días. Los del trabajo comercial se cuentan sin nombres de empresas ni de clientes.</p></div>
+   <figure class="ph" data-alt="Dueña de una cafetería sonriendo detrás del mostrador"><img src="https://images.unsplash.com/photo-1753351052363-53ce102830eb?ixlib=rb-4.1.0&w=1100&h=1100&fit=crop&crop=faces&q=70&fm=jpg" alt="Dueña de una cafetería sonriendo detrás del mostrador" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('off')"></figure>
+  </div>
   <div class="cases" id="caseList"></div>
  </div>
 </section>
 
-<section class="how" id="como">
+<section class="how stack" id="como" style="z-index:4">
  <div class="wrap">
-  <h2>Cómo trabajamos</h2>
+  <div class="split"><figure class="ph" data-alt="Dos mujeres conversando frente a una notebook"><img src="https://images.unsplash.com/photo-1590650516494-0c8e4a4dd67e?ixlib=rb-4.1.0&w=1200&h=900&fit=crop&crop=faces&q=70&fm=jpg" alt="Dos mujeres conversando frente a una notebook" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('off')"></figure><div><span class="eyebrow">Cómo trabajamos</span><h2 style="font-size:clamp(34px,4.6vw,56px)">De tu problema a la herramienta, en tres pasos</h2><p style="margin-top:16px;font-size:18px;color:#3d3214">Charlamos, te paso una propuesta con precio cerrado y te lo entrego funcionando.</p></div></div>
   <div class="steps">
    <div class="step"><div class="n">1</div><h3>Me contás el problema</h3><p>Una charla corta para entender qué te lleva tiempo y cómo lo hacés hoy.</p></div>
    <div class="step"><div class="n">2</div><h3>Te paso una propuesta</h3><p>Qué voy a armar, cuánto tarda y un precio cerrado, sin sorpresas.</p></div>
@@ -171,32 +321,42 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
  </div>
 </section>
 
-<section class="me" id="flor">
+<section class="me stack" id="flor" style="z-index:5">
  <div class="wrap">
   <div class="face" aria-hidden="true">
    <svg width="60%" viewBox="0 0 34 34"><path d="M6 9l5 16 5-16M18 25l5-16 5 16" fill="none" stroke="#E3A82B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
   </div>
   <div>
-   <h2>Hola, soy Flor</h2>
+   <span class="eyebrow">Quién soy</span><h2>Hola, soy Flor</h2>
    <p class="intro" style="margin-top:18px">Trabajo en consumo masivo, del lado comercial, y tengo un gimnasio. No soy programadora ni gurú de nada.</p>
    <p class="intro">Empecé a usar IA para sacarme de encima tareas que me comían horas, y terminé armando las herramientas que usamos todos los días. Acá cuento cómo las hice, qué salió mal y qué cambió.</p>
   </div>
  </div>
 </section>
 
-<section class="contact" id="contacto">
+<section class="contact stack" id="contacto" style="z-index:6">
  <div class="wrap">
+  <div>
+  <span class="eyebrow">Contacto</span>
   <h2>¿Qué te lleva más tiempo en tu negocio?</h2>
   <p>Contámelo por mensaje y vemos si se puede armar algo que lo resuelva.</p>
   <div class="ctas"><a class="btn" href="https://wa.me/5492994541687">Escribime por WhatsApp</a><a class="btn ghost" href="https://ig.me/m/visionalfa.arg">Escribime por Instagram</a></div>
   <p class="mail">WhatsApp 299 454-1687 · mail visionalfa.arg@gmail.com</p>
+  </div>
+  <div class="chat" role="img" aria-label="Ejemplo de una charla por WhatsApp con Flor">
+   <div class="who"><i>VΛ</i>Flor · Visión Alfa</div>
+   <p class="bub out">Hola Flor, tengo una peluquería y los turnos me vuelven loca.</p>
+   <p class="bub in">¡Hola! Contame cómo los tomás hoy y vemos qué se puede armar.</p>
+   <p class="bub out">Por WhatsApp y anotando en un cuaderno.</p>
+   <p class="bub in">Eso tiene arreglo. Te paso una propuesta con precio cerrado.</p>
+  </div>
  </div>
 </section>
 </main>
 
 <footer>
  <div class="wrap">
-  <span>© Visión Alfa · Patagonia, Argentina</span>
+  <span>© Visión Alfa · Patagonia, Argentina · Fotos: Unsplash (Vitaly Gariev, LinkedIn Sales Solutions, Adam Winger)</span>
   <span>¿Ya compraste un ebook? <a href="cuenta.html">Entrá a Mi cuenta</a></span>
  </div>
  <div class="wrap legal"><a href="terminos.html">Términos y condiciones</a><a href="privacidad.html">Privacidad</a><a href="arrepentimiento.html">Botón de arrepentimiento</a><a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor/formulario">Defensa de las y los Consumidores</a></div>
@@ -210,10 +370,71 @@ const cases=[
  {tag:'Ventas',t:'Objetivos de clientes al día',a:'Cruzar a mano ventas contra objetivos de cada cliente.',n:'Tablero que muestra el avance de cada cliente y cuánto le corresponde.'},
  {tag:'Ventas',t:'Una página de precios por cliente',a:'Cada cliente pedía la lista actualizada, cómo venía en ventas y qué pedir.',n:'Una página por cliente con sus precios con fotos, sus ventas contra el año anterior y un pedido sugerido.'},
  {tag:'Promociones',t:'Sorteos sin papel',a:'Cupones en papel, urnas y carga manual de participantes.',n:'Participación con un QR, registro automático, tablero en vivo y sorteo grabado con el celular.'},
- {tag:'Organización',t:'Mi propia agenda',a:'Calendario, gastos, notas y recordatorios repartidos en varias apps.',n:'Una agenda propia que junta todo en un lugar y muestra también el calendario de Google.'}
+ {tag:'Organización',t:'Mi propia agenda',a:'Calendario, gastos, notas y recordatorios repartidos en varias apps.',n:'Una agenda propia que junta todo en un lugar y muestra también el calendario de Google.'},
+ {tag:'Web',t:'Un panel para ver qué pasa en mi web',a:'Ventas, visitas y reservas repartidas en varias apps, sin saber quién entraba.',n:'Un panel con las ventas, las visitas, de dónde llegan, qué miran y las próximas reuniones.'}
 ];
 document.getElementById('caseList').innerHTML=cases.map(c=>`<article class="case${c.f?' feature':''}"><span class="tag">${c.tag}</span><h3>${c.t}</h3><div class="ba"><div><b>Antes</b>${c.a}</div><div class="now"><b>Ahora</b>${c.n}</div></div></article>`).join('');
 }
+</script>
+<script>
+(()=>{
+ const $=q=>document.querySelector(q), sec=$('#bienvenida');
+ const pv=$('#pv'),pa=$('#pa'),dk=[...sec.querySelectorAll('.dk')],tile=$('.tile'),glow=$('.glow'),
+  shadow=$('.shadow'),brand=$('.brand'),hint=$('.hint'),bar=$('.bar'),caps=[...sec.querySelectorAll('.capt')];
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), seg=(p,a,b)=>cl((p-a)/(b-a));
+ const easeOut=t=>1-Math.pow(1-t,3);
+ const bounce=t=>{const n=7.5625,d=2.75;if(t<1/d)return n*t*t;if(t<2/d)return n*(t-=1.5/d)*t+.75;if(t<2.5/d)return n*(t-=2.25/d)*t+.9375;return n*(t-=2.625/d)*t+.984375};
+ function draw(p){
+  bar.style.transform=`scaleX(${p})`;
+  const tv=bounce(seg(p,.02,.4)), ta=bounce(seg(p,.22,.6)), sv=1-tv, sa=1-ta;
+  pv.style.transform=`translate3d(${-38*sv}%,${-130*sv}%,0) rotate(${-38*sv}deg) scale(${1+.3*sv})`;
+  pa.style.transform=`translate3d(${38*sa}%,${-145*sa}%,0) rotate(${44*sa}deg) scale(${1+.3*sa})`;
+  shadow.style.opacity=(.8*Math.max(tv,ta)*(1-seg(p,.62,.75))).toFixed(3);
+  const tt=easeOut(seg(p,.6,.76));
+  tile.style.opacity=tt; tile.style.transform=`scale(${.6+.4*tt})`;
+  dk.forEach(d=>d.style.opacity=seg(p,.66,.76));
+  glow.style.opacity=(.7*seg(p,.05,.55)).toFixed(3);
+  const bo=easeOut(seg(p,.74,.88));
+  brand.style.opacity=bo; brand.style.transform=`translate3d(0,${(1-bo)*20}px,0)`;
+  hint.style.opacity=1-seg(p,.01,.06);
+  caps.forEach(c=>c.classList.toggle('on',p>=+c.dataset.from&&p<+c.dataset.to));
+ }
+ if(reduce){draw(1);return}
+ let target=0,cur=0,running=false;
+ const read=()=>{const total=sec.offsetHeight-innerHeight;target=cl(-sec.getBoundingClientRect().top/total)};
+ function loop(){cur+= (target-cur)*.14; if(Math.abs(target-cur)<.0008)cur=target;
+  draw(cur); if(cur!==target)requestAnimationFrame(loop); else running=false}
+ function kick(){read(); if(!running){running=true;requestAnimationFrame(loop)}}
+ addEventListener('scroll',kick,{passive:true}); addEventListener('resize',kick);
+ read(); cur=target; draw(cur);
+})();
+</script>
+<script>
+(()=>{
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const secs=[...document.querySelectorAll('main>section.stack')];
+ const dims=secs.map(s=>{const d=document.createElement('div');d.className='dim';d.setAttribute('aria-hidden','true');s.appendChild(d);return d});
+ const wraps=secs.map(s=>s.querySelector(':scope>.wrap'));
+ const cl=x=>Math.min(1,Math.max(0,x));
+ let vh=innerHeight;
+ function layout(){vh=innerHeight;secs.forEach(s=>s.style.setProperty('--st',Math.min(0,vh-s.offsetHeight)+'px'));frame()}
+ function frame(){
+  for(let i=0;i<secs.length-1;i++){
+   const top=secs[i+1].getBoundingClientRect().top, c=cl((vh-top)/vh);
+   dims[i].style.opacity=(c*.45).toFixed(3);
+   wraps[i].style.transform=c>0?`translate3d(0,${(-c*40).toFixed(1)}px,0) scale(${(1-c*.06).toFixed(4)})`:'';
+  }
+  // la franja que entra sube un poco más rápido que el scroll
+  for(let i=1;i<secs.length;i++){
+   const r=secs[i].getBoundingClientRect(), e=cl((vh-r.top)/(vh*.6));
+   wraps[i].style.opacity=(0.35+0.65*e).toFixed(3);
+  }
+ }
+ let t=false;
+ addEventListener('scroll',()=>{if(t)return;t=true;requestAnimationFrame(()=>{t=false;frame()})},{passive:true});
+ addEventListener('resize',layout); addEventListener('load',layout); layout();
+})();
 </script>
 <script src="js/visita.js" defer></script>
 </body>
