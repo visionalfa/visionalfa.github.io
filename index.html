@@ -123,7 +123,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
  <div class="wrap">
   <div>
    <h1>Herramientas con IA que <b>resuelven problemas reales</b> de negocios chicos.</h1>
-   <p class="lead">Soy Flor. Con IA armé la app de turnos de un gimnasio, la agenda de un veterinario, tableros y páginas para clientes y sorteos sin papel. Todo está funcionando hoy. Contame qué te lleva más tiempo en tu negocio y te lo armo.</p>
+   <p class="lead">Soy Flor. Con IA armé la app de turnos de un gimnasio, la agenda de un veterinario, tableros y páginas para clientes, sorteos sin papel y mi propia agenda. Todo está funcionando hoy. Contame qué te lleva más tiempo en tu negocio y te lo armo.</p>
    <div class="ctas">
     <a class="btn" href="https://ig.me/m/visionalfa.arg">Contame tu caso</a>
     <a class="btn ghost" href="#casos">Ver los casos</a>
@@ -150,7 +150,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 <section id="casos">
  <div class="wrap">
-  <h2>Cinco casos que ya funcionan</h2>
+  <h2>Seis casos que ya funcionan</h2>
   <p class="intro">Cada uno empezó con un problema concreto de todos los días. Los del trabajo comercial se cuentan sin nombres de empresas ni de clientes.</p>
   <div class="cases" id="caseList"></div>
  </div>
@@ -205,7 +205,8 @@ const cases=[
  {tag:'Veterinaria',t:'La agenda de un veterinario a domicilio',a:'Turnos por teléfono, agenda y cobros anotados aparte.',n:'Página para reservar, panel con agenda y finanzas, y recordatorios de vacunas para cada dueño.'},
  {tag:'Ventas',t:'Objetivos de clientes al día',a:'Cruzar a mano ventas contra objetivos de cada cliente.',n:'Tablero que muestra el avance de cada cliente y cuánto le corresponde.'},
  {tag:'Ventas',t:'Una página de precios por cliente',a:'Cada cliente pedía la lista actualizada, cómo venía en ventas y qué pedir.',n:'Una página por cliente con sus precios con fotos, sus ventas contra el año anterior y un pedido sugerido.'},
- {tag:'Promociones',t:'Sorteos sin papel',a:'Cupones en papel, urnas y carga manual de participantes.',n:'Participación con un QR, registro automático, tablero en vivo y sorteo grabado con el celular.'}
+ {tag:'Promociones',t:'Sorteos sin papel',a:'Cupones en papel, urnas y carga manual de participantes.',n:'Participación con un QR, registro automático, tablero en vivo y sorteo grabado con el celular.'},
+ {tag:'Organización',t:'Mi propia agenda',a:'Calendario, gastos, notas y recordatorios repartidos en varias apps.',n:'Una agenda propia que junta todo en un lugar y muestra también el calendario de Google.'}
 ];
 document.getElementById('caseList').innerHTML=cases.map(c=>`<article class="case${c.f?' feature':''}"><span class="tag">${c.tag}</span><h3>${c.t}</h3><div class="ba"><div><b>Antes</b>${c.a}</div><div class="now"><b>Ahora</b>${c.n}</div></div></article>`).join('');
 }
