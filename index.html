@@ -302,8 +302,8 @@ footer{position:relative;z-index:9}
 <section id="casos" class="stack" style="z-index:3">
  <div class="wrap">
   <div class="split">
-   <div><span class="eyebrow">Casos reales</span><h2 style="font-size:clamp(34px,4.6vw,56px)">Siete casos que ya funcionan</h2>
-   <p class="intro" style="margin-top:18px;font-size:18px">Cada uno empezó con un problema concreto de todos los días. Los del trabajo comercial se cuentan sin nombres de empresas ni de clientes.</p></div>
+   <div><span class="eyebrow">Lo que armé</span><h2 style="font-size:clamp(34px,4.6vw,56px)">Diez herramientas hechas con IA</h2>
+   <p class="intro" style="margin-top:18px;font-size:18px">Cada una resuelve un problema concreto de todos los días. Las del trabajo comercial se cuentan sin nombres de empresas ni de clientes.</p></div>
    <figure class="ph" data-alt="Dueña de una cafetería sonriendo detrás del mostrador"><img src="https://images.unsplash.com/photo-1753351052363-53ce102830eb?ixlib=rb-4.1.0&w=1100&h=1100&fit=crop&crop=faces&q=70&fm=jpg" alt="Dueña de una cafetería sonriendo detrás del mostrador" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('off')"></figure>
   </div>
   <div class="cases" id="caseList"></div>
@@ -371,7 +371,10 @@ const cases=[
  {tag:'Ventas',t:'Una página de precios por cliente',a:'Cada cliente pedía la lista actualizada, cómo venía en ventas y qué pedir.',n:'Una página por cliente con sus precios con fotos, sus ventas contra el año anterior y un pedido sugerido.'},
  {tag:'Promociones',t:'Sorteos sin papel',a:'Cupones en papel, urnas y carga manual de participantes.',n:'Participación con un QR, registro automático, tablero en vivo y sorteo grabado con el celular.'},
  {tag:'Organización',t:'Mi propia agenda',a:'Calendario, gastos, notas y recordatorios repartidos en varias apps.',n:'Una agenda propia que junta todo en un lugar y muestra también el calendario de Google.'},
- {tag:'Web',t:'Un panel para ver qué pasa en mi web',a:'Ventas, visitas y reservas repartidas en varias apps, sin saber quién entraba.',n:'Un panel con las ventas, las visitas, de dónde llegan, qué miran y las próximas reuniones.'}
+ {tag:'Web',t:'Un panel para ver qué pasa en mi web',a:'Ventas, visitas y reservas repartidas en varias apps, sin saber quién entraba.',n:'Un panel con las ventas, las visitas, de dónde llegan, qué miran y las próximas reuniones.'},
+ {tag:'Educación',t:'Un juego para aprender a leer con sílabas',a:'Practicar la lectura solo con fichas y cuadernos de papel.',n:'Un juego en el celular: aparece un dibujo, se tocan las sílabas en orden y una voz las va leyendo.'},
+ {tag:'Tienda',t:'Una tienda de ropa con pedidos por WhatsApp',a:'Fotos sueltas en Instagram y talles y precios que se preguntan uno por uno.',n:'Un catálogo con fotos, precios, talles y stock. La dueña carga las prendas desde el celular y el pedido llega armado por WhatsApp.'},
+ {tag:'Eventos',t:'Una página para un salón de eventos',a:'Consultas por mensaje, fechas anotadas en una agenda y presupuestos hechos a mano.',n:'Una página con el salón, el catering y las fechas libres, y un presupuesto que se arma solo y llega por WhatsApp.'}
 ];
 document.getElementById('caseList').innerHTML=cases.map(c=>`<article class="case${c.f?' feature':''}"><span class="tag">${c.tag}</span><h3>${c.t}</h3><div class="ba"><div><b>Antes</b>${c.a}</div><div class="now"><b>Ahora</b>${c.n}</div></div></article>`).join('');
 }
